@@ -1,17 +1,21 @@
-# uhtm_campus
+# UTHM Smart Campus App
 
-A new Flutter project.
+A Flutter app for UTHM students. The idea is to put the things a student needs every day in one app.
 
-## Getting Started
+## What is in it
 
-This project is a starting point for a Flutter application.
+- Timetable, can be saved as PDF
+- Campus map
+- Room booking
+- Cafe and mini shop pages
+- Study planner and reminders with notifications
+- English, Malay and Arabic
 
-A few resources to get you started if this is your first Flutter project:
+There is no backend. The login uses demo accounts saved inside the app.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## How to run
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
